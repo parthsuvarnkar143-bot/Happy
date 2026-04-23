@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Sayali 💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9ec4, #ffd6a5, #c3f0ff);
+    overflow-x: hidden;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 3rem;
+    margin-top: 40px;
+    text-shadow: 0 0 20px #ff4da6;
+    animation: float 3s infinite ease-in-out;
+}
+
+h2 {
+    text-align: center;
+    color: white;
+    margin-top: 40px;
+    text-shadow: 0 0 10px #ff4da6;
+}
+
+/* Card */
+.card {
+    width: 90%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    background: rgba(255,255,255,0.5);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 25px rgba(255,255,255,0.6);
+    animation: fadeIn 1.5s ease;
+}
+
+.msg {
+    font-size: 1.2rem;
+    color: #4c004c;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Photos Grid */
+.photos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.photos img {
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255,255,255,0.7);
+    transition: transform 0.3s;
+}
+
+.photos img:hover {
+    transform: scale(1.08);
+}
+
+/* Stickers */
+.stickers img {
+    width: 110px;
+    margin: 10px;
+    animation: float 3s infinite ease-in-out;
+}
+
+/* Animations */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9);}
+    to { opacity: 1; transform: scale(1);}
+}
+
+/* Confetti */
+.confetti {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    top: -10px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(120vh) rotate(360deg);
+    }
+}
+
+/* Floating Hearts */
+.heart {
+    position: fixed;
+    color: #ff4da6;
+    font-size: 20px;
+    animation: rise 5s linear infinite;
+}
+
+@keyframes rise {
+    from {
+        transform: translateY(100vh);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday Sayali (Kajuu 💖) 🎉</h1>
+
+<div class="card">
+    <p class="msg">
+        Hey Kajuu 💕<br><br>
+        Today is your special day, Sayali! ✨<br>
+        You are one of the most beautiful souls I know 💖<br>
+        Your smile, your vibe, your energy — everything is just perfect 🌸<br><br>
+
+        I’m really lucky to have you in my life 💫<br>
+        Keep shining, keep smiling and stay amazing always 💕<br><br>
+
+        This little website is just a small surprise for you 😊🎁
+    </p>
+</div>
+
+<h2>🐻 Cute Bubu & Dudu 💕</h2>
+
+<div class="stickers" style="text-align:center;">
+    <img src="bubu1.jpg">
+    <img src="bubu2.jpg">
+    <img src="bubu3.jpg">
+</div>
+
+<h2>📸 Our Memories</h2>
+
+<div class="photos">
+    <img src="image1.jpg">
+    <img src="image2.jpg">
+    <img src="image3.jpg">
+    <img src="image4.jpg">
+</div>
+
+<script>
+/* Confetti */
+for (let i = 0; i < 80; i++) {
+    let conf = document.createElement("div");
+    conf.className = "confetti";
+    conf.style.left = Math.random()*100 + "vw";
+    conf.style.background = ["#ff4da6","#ffd700","#00e5ff","#ff7b00"][Math.floor(Math.random()*4)];
+    conf.style.animationDuration = (Math.random()*3 + 2) + "s";
+    document.body.appendChild(conf);
+}
+
+/* Floating Hearts */
+setInterval(() => {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.fontSize = (Math.random()*20 + 15) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 5000);
+}, 300);
+</script>
+
+</body>
+</html>
